@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,tailwind,express,nodejs,fastapi,sql,postgres,prisma,git,github,netlify,vscode,postman&perline=9" />
+    <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,tailwind,express,nodejs,fastapi,postgres,prisma,git,github,netlify,vscode,postman&perline=9" />
   </a>
 </p>
 
