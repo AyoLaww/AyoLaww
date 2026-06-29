@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,tailwind,express,nodejs,fastapi,postgres,prisma,git,github,netlify,vscode,postman&perline=9" />
+    <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,tailwind,express,nodejs,fastapi,sql,postgres,prisma,git,github,netlify,vscode,postman&perline=9" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 ---
 
-<h4>Stats for nerds</h4>
+<!-- <h4>Stats for nerds</h4>
 
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=AyoLaww&show_icons=true&theme=dark)
 
@@ -38,4 +38,4 @@ I love Formula 1. Team LH44 🏎️ Forza Ferrari 🏁
 
 ---
 
-*Made by Law 💯*
+*Made by Law 💯* -->
